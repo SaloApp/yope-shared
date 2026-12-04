@@ -16,8 +16,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "Shared",
-            url: "https://storage.googleapis.com/saloapp-ios-frameworks/frameworks/main/20261203_065203/SharedData.xcframework.zip",
-            checksum: "fab8a9e23070bb87568cf0dac08c04548ed52f8688cd89fbc8e53ad54a271b10"
+            url: "https://storage.googleapis.com/saloapp-ios-frameworks/frameworks/codex/holiday-tree-media-metadata/20261204_100536/SharedData.xcframework.zip",
+            checksum: "8526b9e2c0af6abb0d92b539a5d987d6e79b76a4ef5c4d3684135af7b2e89b79"
         )
     ]
 )
